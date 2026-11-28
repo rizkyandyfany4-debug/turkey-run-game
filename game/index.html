@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Gobble's Great Escape — a turkey escape game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e1c0a;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+  }
+  #game-canvas {
+    width: min(96vw, 1280px);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #ffb35c;
+    border: 4px solid #5e3a12;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game-canvas" width="960" height="540"></canvas>
+<script src="src/config.js"></script>
+<script src="src/random.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/turkey.js"></script>
+<script src="src/farmer.js"></script>
+<script src="src/obstacles.js"></script>
+<script src="src/stages.js"></script>
+<script src="src/render.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
